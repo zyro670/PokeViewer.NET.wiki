@@ -17,6 +17,7 @@ If you wish to stop the bot prematurely to do other things, click `HardStop` to 
 
 **- Note: If you need to create a new sandwich to reactivate your bonus, I suggest clicking `HardStop` first to reload the app and prepare the setup again.**
 
-**- Start Timer and Click Fetch right after making your sandwich and returning to the picnic.**
+- Exit and ReEnter camp to remove any residual egg data.
+- Start Timer and Click Fetch right after making your sandwich and returning to the picnic.
 
 -----
