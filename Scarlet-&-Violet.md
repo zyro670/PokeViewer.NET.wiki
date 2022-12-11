@@ -1,6 +1,7 @@
 `Egg View`
 
 Requirements:
+- Make sure your boxes are set to Box 1.
 - Box 1 Slot 1 must be empty, this bot will delete any PK9 data in there.
 
 Setup: 
