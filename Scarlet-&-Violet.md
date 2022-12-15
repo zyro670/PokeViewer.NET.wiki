@@ -19,6 +19,7 @@ Setup:
 - You should see the window update with the newest egg when available.
 - The bot will collect the egg and then delete it from b1s1 upon collection.
 - Bot will stop when a match is found.
+- Should average at least 80 eggs per sandwich.
 
 If you wish to stop the bot prematurely to do other things, click `HardStop` to reload the app.
 
