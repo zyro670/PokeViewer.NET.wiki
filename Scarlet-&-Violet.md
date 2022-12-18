@@ -9,7 +9,7 @@ Requirements:
 
 Setup: 
 
-![image](https://user-images.githubusercontent.com/62817135/207776056-f63ba737-5756-4ab3-878c-bb7a9667e734.png)
+![image](https://user-images.githubusercontent.com/62817135/208315763-b02c13c2-e515-4b56-9839-dae06e535473.png)
 
 - Check `Dump Shiny Eggs?` to dump all shiny eggs found.
 - Check `Stop On Shiny?` if you want to stop on shiny.
