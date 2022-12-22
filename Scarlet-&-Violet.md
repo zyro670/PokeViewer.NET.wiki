@@ -3,9 +3,9 @@
 Requirements:
 - Make sure your boxes are set to Box 1.
 - Box 1 Slot 1 must be empty, this bot will delete any PK9 data in there.
-- Start with your character facing your basket with the table to the left.
+- Start with your character facing to or away from the basket with the table in front of your character.
 
-![image](https://user-images.githubusercontent.com/62817135/208785759-6450d587-5d09-4834-ac37-c2305edf644a.png)
+![image](https://i.imgur.com/FkVtKgG.png)
 
 Setup: 
 
