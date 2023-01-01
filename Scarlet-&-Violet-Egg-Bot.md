@@ -1,12 +1,11 @@
 `Egg View`
 
 Requirements:
-- Currently only works on English games.
 - Make sure your boxes are set to Box 1.
 - Box 1 Slot 1 must be empty, this bot will delete any PK9 data in there.
-- Start with your character facing to or away from the basket with the table in front of your character.
+- Start with your character facing to the basket with the table in front of your character.
 
-![image](https://i.imgur.com/FkVtKgG.png)
+![image](https://user-images.githubusercontent.com/62817135/210178503-b5c711cf-97e8-47db-9137-c1f5039f2ee0.png)
 
 Setup: 
 
