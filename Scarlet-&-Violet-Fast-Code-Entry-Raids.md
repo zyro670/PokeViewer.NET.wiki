@@ -3,5 +3,6 @@
 - Enter valid raid code in textbox and click enter.
 - Code will be entered and press PLUS to enter the raid.
 - Click clear text to empty textbox.
+- Auto Mode: Clears clipboard, then monitors clipboard for a copied text, auto pastes to textbox, and enters raid code. (While active button is disabled from clicking)
 
-![image](https://user-images.githubusercontent.com/62817135/210203999-929199db-2900-423e-afe7-22bbc995c2f8.png)
+![image](https://user-images.githubusercontent.com/62817135/210697667-13209e17-9746-4be5-b2e3-611b5bfe597e.png)
