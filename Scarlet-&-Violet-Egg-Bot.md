@@ -9,7 +9,7 @@ Requirements:
 
 Setup: 
 
-![image](https://user-images.githubusercontent.com/62817135/212504662-f70bd5ce-cb36-45c4-af82-e6bc2879cd89.png)
+![image](https://user-images.githubusercontent.com/62817135/212559839-0bc14aee-8c88-48e8-9274-fb1ba6e284d1.png)
 
 - Check `Stop On Shiny?` if you want to stop on shiny.
 - Check `3 Segment/Family of 3?` to stop on a 3 Segment Dunsparce or Family of 3 Maushold.
@@ -24,5 +24,7 @@ Setup:
 - This does NOT collect any eggs, you must manually claim your egg once a match is found. Ensure to collect everything from the basket.
 
 If you wish to stop the bot prematurely to do other things, click `HardStop` to reload the app.
+
+![image](https://user-images.githubusercontent.com/62817135/212504662-f70bd5ce-cb36-45c4-af82-e6bc2879cd89.png)
 
 -----
