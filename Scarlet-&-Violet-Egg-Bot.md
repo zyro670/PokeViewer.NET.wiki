@@ -1,6 +1,7 @@
 `Egg View`
 
 Requirements:
+- Ensure text speed is set to Fast in your in-game settings.
 - Make sure your boxes are set to Box 1.
 - Box 1 Slot 1 must be empty, this bot will delete any PK9 data in there.
 - Start with your character facing the table as if you just entered the picnic.
@@ -24,6 +25,14 @@ Setup:
 - This does NOT collect any eggs, you must manually claim your egg once a match is found. Ensure to collect everything from the basket.
 
 If you wish to stop the bot prematurely to do other things, click `HardStop` to reload the app.
+
+-----
+
+Todo:
+- IV filter
+- Gender filter
+
+-----
 
 ![image](https://user-images.githubusercontent.com/62817135/212504662-f70bd5ce-cb36-45c4-af82-e6bc2879cd89.png)
 
